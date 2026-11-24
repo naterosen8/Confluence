@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T02:48:17.812Z",
+  "generatedAt": "2026-11-24T05:34:36.726Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -1047,7 +1047,7 @@
     },
     "AMD": {
       "cik": 2488,
-      "entityName": "ADVANCED MICRO DEVICES, INC",
+      "entityName": "ADVANCED MICRO DEVICES INC",
       "quarters": [
         {
           "asOf": "2023-12-30",
