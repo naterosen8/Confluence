@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T05:34:36.726Z",
+  "generatedAt": "2026-11-25T04:34:07.335Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -3753,7 +3753,7 @@
     },
     "MU": {
       "cik": 723125,
-      "entityName": "Micron Technology, Inc.",
+      "entityName": "Micron Technology, Inc.",
       "quarters": [
         {
           "asOf": "2023-11-30",
