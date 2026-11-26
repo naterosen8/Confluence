@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T04:34:07.335Z",
+  "generatedAt": "2026-11-26T03:52:01.029Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -9479,22 +9479,8 @@
     },
     "TGT": {
       "cik": 27419,
-      "entityName": "Target Corporation",
+      "entityName": "TARGET CORPORATION",
       "quarters": [
-        {
-          "asOf": "2023-10-28",
-          "form": "10-Q",
-          "assets": 56229000000,
-          "liabilities": 43715000000,
-          "equity": 12514000000,
-          "currentAssets": 18599000000,
-          "currentLiabilities": 21502000000,
-          "cash": 4023000000,
-          "debt": 14815000000,
-          "shares": 461605464,
-          "revenue": 25398000000,
-          "netIncome": 971000000
-        },
         {
           "asOf": "2024-02-03",
           "form": "10-K",
@@ -9648,6 +9634,20 @@
           "shares": 454191112,
           "revenue": 26539000000,
           "netIncome": 1877000000
+        },
+        {
+          "asOf": "2026-10-31",
+          "form": "10-Q",
+          "assets": 64049000000,
+          "liabilities": 45682000000,
+          "equity": 18367000000,
+          "currentAssets": 23120000000,
+          "currentLiabilities": 23296000000,
+          "cash": 7291000000,
+          "debt": 14815000000,
+          "shares": 454296736,
+          "revenue": 27067000000,
+          "netIncome": 1211000000
         }
       ]
     },
