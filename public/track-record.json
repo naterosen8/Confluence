@@ -66536,5 +66536,47 @@
     "verdict": "leaning-up",
     "score": 2,
     "price": 70.47
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "ADA/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.1486
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "AVAX/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 6.596
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "BTC/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 60577.18
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "ETH/USD",
+    "verdict": "leaning-up",
+    "score": 1,
+    "price": 1689.85
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "LINK/USD",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 9.278
+  },
+  {
+    "date": "2026-11-26",
+    "symbol": "SOL/USD",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 71.03
   }
 ]
