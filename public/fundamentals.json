@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:34:39.929Z",
+  "generatedAt": "2026-12-01T10:13:36.476Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -8438,20 +8438,6 @@
       "entityName": "Walmart Inc.",
       "quarters": [
         {
-          "asOf": "2023-10-31",
-          "form": "10-Q",
-          "assets": 259174000000,
-          "liabilities": 179718000000,
-          "equity": 79456000000,
-          "currentAssets": 88391000000,
-          "currentLiabilities": 104230000000,
-          "cash": 12154000000,
-          "debt": 39148000000,
-          "shares": 2691563850,
-          "revenue": 159439000000,
-          "netIncome": 453000000
-        },
-        {
           "asOf": "2024-01-31",
           "form": "10-K",
           "assets": 252399000000,
@@ -8604,6 +8590,20 @@
           "shares": 7958079155,
           "revenue": 186100000000,
           "netIncome": 6366000000
+        },
+        {
+          "asOf": "2026-10-31",
+          "form": "10-Q",
+          "assets": 311615000000,
+          "liabilities": 211392000000,
+          "equity": 100223000000,
+          "currentAssets": 101442000000,
+          "currentLiabilities": 124556000000,
+          "cash": 13432000000,
+          "debt": 45183000000,
+          "shares": 7933746241,
+          "revenue": 186757000000,
+          "netIncome": 4945000000
         }
       ]
     },
