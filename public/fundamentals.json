@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:05:24.244Z",
+  "generatedAt": "2026-12-03T21:14:42.695Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -1398,20 +1398,6 @@
       "entityName": "Salesforce, Inc.",
       "quarters": [
         {
-          "asOf": "2023-10-31",
-          "form": "10-Q",
-          "assets": 91022000000,
-          "liabilities": 32932000000,
-          "equity": 58090000000,
-          "currentAssets": 20202000000,
-          "currentLiabilities": 19394000000,
-          "cash": 6532779000,
-          "debt": 9425000000,
-          "shares": 973000000,
-          "revenue": 8720000000,
-          "netIncome": 1224000000
-        },
-        {
           "asOf": "2024-01-31",
           "form": "10-K",
           "assets": 99823000000,
@@ -1564,6 +1550,20 @@
           "shares": 819000000,
           "revenue": 11345000000,
           "netIncome": 3526000000
+        },
+        {
+          "asOf": "2026-10-31",
+          "form": "10-Q",
+          "assets": 110706000000,
+          "liabilities": 69743000000,
+          "equity": 40963000000,
+          "currentAssets": 18104000000,
+          "currentLiabilities": 24798000000,
+          "cash": 6703779000,
+          "debt": 39295000000,
+          "shares": 823000000,
+          "revenue": 11630000000,
+          "netIncome": 2034000000
         }
       ]
     },
