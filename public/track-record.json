@@ -70582,5 +70582,47 @@
     "verdict": "leaning-down",
     "score": -2,
     "price": 0.9273
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "ADA/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.1407
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "BTC/USD",
+    "verdict": "leaning-up",
+    "score": 1,
+    "price": 52853.16
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "DOGE/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.0564
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "ETH/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 1614.46
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "SOL/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 68.76
+  },
+  {
+    "date": "2026-12-03",
+    "symbol": "XRP/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 0.8506
   }
 ]
