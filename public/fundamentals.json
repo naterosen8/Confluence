@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:08:58.057Z",
+  "generatedAt": "2026-12-10T10:01:09.616Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -354,20 +354,6 @@
       "entityName": "NVIDIA CORP",
       "quarters": [
         {
-          "asOf": "2023-10-29",
-          "form": "10-Q",
-          "assets": 54148000000,
-          "liabilities": 20883000000,
-          "equity": 33265000000,
-          "currentAssets": 32658000000,
-          "currentLiabilities": 9101000000,
-          "cash": 18281000000,
-          "debt": 9706000000,
-          "shares": 2470000000,
-          "revenue": 18120000000,
-          "netIncome": 9243000000
-        },
-        {
           "asOf": "2024-01-28",
           "form": "10-K",
           "assets": 65728000000,
@@ -520,6 +506,20 @@
           "shares": 24200000000,
           "revenue": 96221000000,
           "netIncome": 59688000000
+        },
+        {
+          "asOf": "2026-10-25",
+          "form": "10-Q",
+          "assets": 372188000000,
+          "liabilities": 105522000000,
+          "equity": 266666000000,
+          "currentAssets": 221994000000,
+          "currentLiabilities": 54361000000,
+          "cash": 78211000000,
+          "debt": 32371000000,
+          "shares": 24100000000,
+          "revenue": 115844000000,
+          "netIncome": 65287000000
         }
       ]
     },
