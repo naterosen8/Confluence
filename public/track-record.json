@@ -76400,56 +76400,104 @@
     "symbol": "ADA/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 0.1251
+    "price": 0.1251,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 0.1201,
+      "returnPct": -3.9968025579536297,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "AVAX/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 5.684
+    "price": 5.684,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 5.602,
+      "returnPct": -1.4426460239268093,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "BTC/USD",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 46962.88
+    "price": 46962.88,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 43848.76,
+      "returnPct": -6.631024332408905,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "DOGE/USD",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 0.0473
+    "price": 0.0473,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 0.0437,
+      "returnPct": -7.610993657505283,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "ETH/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 1449.66
+    "price": 1449.66,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 1365.73,
+      "returnPct": -5.78963343128734,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "LINK/USD",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 7.231
+    "price": 7.231,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 6.942,
+      "returnPct": -3.9966809569907302,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "SOL/USD",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 57.33
+    "price": 57.33,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 55.28,
+      "returnPct": -3.5757892900749995,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-11",
     "symbol": "XRP/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 0.7747
+    "price": 0.7747,
+    "outcome": {
+      "resolvedDate": "2026-12-16",
+      "exitPrice": 0.736,
+      "returnPct": -4.9954821221117935,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-14",
@@ -76982,5 +77030,61 @@
     "verdict": "leaning-down",
     "score": -1,
     "price": 0.746
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "ADA/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.1196
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "AVAX/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 5.502
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "BTC/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 44306.35
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "DOGE/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 0.0442
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "ETH/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 1381.24
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "LINK/USD",
+    "verdict": "aligned-down",
+    "score": -3,
+    "price": 6.932
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "SOL/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 54.89
+  },
+  {
+    "date": "2026-12-15",
+    "symbol": "XRP/USD",
+    "verdict": "leaning-down",
+    "score": -1,
+    "price": 0.7415
   }
 ]
