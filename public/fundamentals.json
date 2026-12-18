@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:28:03.017Z",
+  "generatedAt": "2026-12-18T01:02:28.819Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -1743,7 +1743,7 @@
     },
     "BAC": {
       "cik": 70858,
-      "entityName": "BofA Finance LLC",
+      "entityName": "BANK OF AMERICA CORP /DE/",
       "quarters": [
         {
           "asOf": "2023-12-31",
@@ -2688,21 +2688,6 @@
       "entityName": "Broadcom Inc.",
       "quarters": [
         {
-          "asOf": "2023-10-29",
-          "form": "10-K",
-          "assets": 72861000000,
-          "liabilities": 48873000000,
-          "equity": 23988000000,
-          "equityBasis": "derived",
-          "currentAssets": 20847000000,
-          "currentLiabilities": 7405000000,
-          "cash": 14189000000,
-          "debt": 42521000000,
-          "shares": 412735504,
-          "revenue": null,
-          "netIncome": null
-        },
-        {
           "asOf": "2024-02-04",
           "form": "10-Q",
           "assets": 177870000000,
@@ -2809,7 +2794,7 @@
         },
         {
           "asOf": "2025-11-02",
-          "form": "10-Q",
+          "form": "10-K",
           "assets": 171092000000,
           "liabilities": 89800000000,
           "equity": 81292000000,
@@ -2866,27 +2851,28 @@
           "shares": 4757580198,
           "revenue": 29591000000,
           "netIncome": 13088000000
+        },
+        {
+          "asOf": "2026-11-01",
+          "form": "10-K",
+          "assets": 203203000000,
+          "liabilities": 90715000000,
+          "equity": 112488000000,
+          "equityBasis": "derived",
+          "currentAssets": 67048000000,
+          "currentLiabilities": 22832000000,
+          "cash": 28624000000,
+          "debt": 57223000000,
+          "shares": 4773629865,
+          "revenue": null,
+          "netIncome": null
         }
       ]
     },
     "ORCL": {
       "cik": 1341439,
-      "entityName": "ORACLE CORP",
+      "entityName": "Oracle Corporation",
       "quarters": [
-        {
-          "asOf": "2023-11-30",
-          "form": "10-Q",
-          "assets": 134324000000,
-          "liabilities": 130458000000,
-          "equity": 3866000000,
-          "currentAssets": 19289000000,
-          "currentLiabilities": 24407000000,
-          "cash": 8690000000,
-          "debt": 4061000000,
-          "shares": 2739821000,
-          "revenue": 12941000000,
-          "netIncome": 2503000000
-        },
         {
           "asOf": "2024-02-29",
           "form": "10-Q",
@@ -3040,6 +3026,20 @@
           "shares": 2880471000,
           "revenue": 19345000000,
           "netIncome": 4760000000
+        },
+        {
+          "asOf": "2026-11-30",
+          "form": "10-Q",
+          "assets": 339586000000,
+          "liabilities": 258351000000,
+          "equity": 81235000000,
+          "currentAssets": 56852000000,
+          "currentLiabilities": 58902000000,
+          "cash": 34738000000,
+          "debt": 7199000000,
+          "shares": 3023736000,
+          "revenue": 22089000000,
+          "netIncome": 4958000000
         }
       ]
     },
@@ -4449,7 +4449,7 @@
     },
     "PANW": {
       "cik": 1327567,
-      "entityName": "PALO ALTO NETWORKS, INC",
+      "entityName": "Palo Alto Networks Inc",
       "quarters": [
         {
           "asOf": "2024-01-31",
@@ -8612,20 +8612,6 @@
       "entityName": "COSTCO WHOLESALE CORP /NEW",
       "quarters": [
         {
-          "asOf": "2023-11-26",
-          "form": "10-Q",
-          "assets": 73723000000,
-          "liabilities": 47576000000,
-          "equity": 26147000000,
-          "currentAssets": 40080000000,
-          "currentLiabilities": 36768000000,
-          "cash": 17864000000,
-          "debt": 6946000000,
-          "shares": 442740572,
-          "revenue": 57799000000,
-          "netIncome": 1589000000
-        },
-        {
           "asOf": "2024-02-18",
           "form": "10-Q",
           "assets": 66323000000,
@@ -8767,7 +8753,7 @@
         },
         {
           "asOf": "2026-08-30",
-          "form": "10-K",
+          "form": "10-Q",
           "assets": 89045000000,
           "liabilities": 53242000000,
           "equity": 35803000000,
@@ -8778,6 +8764,20 @@
           "shares": 443478804,
           "revenue": null,
           "netIncome": null
+        },
+        {
+          "asOf": "2026-11-22",
+          "form": "10-Q",
+          "assets": 95167000000,
+          "liabilities": 71301000000,
+          "equity": 23866000000,
+          "currentAssets": 51646000000,
+          "currentLiabilities": 62138000000,
+          "cash": 23198000000,
+          "debt": 6161000000,
+          "shares": 443129349,
+          "revenue": 75767000000,
+          "netIncome": 2514000000
         }
       ]
     },
@@ -11396,20 +11396,6 @@
       "entityName": "DEERE & CO",
       "quarters": [
         {
-          "asOf": "2023-10-29",
-          "form": "10-K",
-          "assets": 104087000000,
-          "liabilities": 82201000000,
-          "equity": 21785000000,
-          "currentAssets": null,
-          "currentLiabilities": null,
-          "cash": 7458000000,
-          "debt": 50386000000,
-          "shares": 288000577,
-          "revenue": null,
-          "netIncome": null
-        },
-        {
           "asOf": "2024-01-28",
           "form": "10-Q",
           "assets": 101371000000,
@@ -11509,7 +11495,7 @@
         },
         {
           "asOf": "2025-11-02",
-          "form": "10-Q",
+          "form": "10-K",
           "assets": 105996000000,
           "liabilities": 79989000000,
           "equity": 25950000000,
@@ -11562,6 +11548,20 @@
           "shares": 269625412,
           "revenue": 12608000000,
           "netIncome": 1379000000
+        },
+        {
+          "asOf": "2026-11-01",
+          "form": "10-K",
+          "assets": 105568000000,
+          "liabilities": 77313000000,
+          "equity": 28248000000,
+          "currentAssets": null,
+          "currentLiabilities": null,
+          "cash": 7211000000,
+          "debt": 47549000000,
+          "shares": 269625412,
+          "revenue": null,
+          "netIncome": null
         }
       ]
     },
