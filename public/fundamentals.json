@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:02:28.819Z",
+  "generatedAt": "2026-12-22T02:57:53.957Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -3753,22 +3753,8 @@
     },
     "MU": {
       "cik": 723125,
-      "entityName": "Micron Technology, Inc.",
+      "entityName": "MICRON TECHNOLOGY INC",
       "quarters": [
-        {
-          "asOf": "2023-11-30",
-          "form": "10-Q",
-          "assets": 63776000000,
-          "liabilities": 20891000000,
-          "equity": 42885000000,
-          "currentAssets": 21058000000,
-          "currentLiabilities": 5962000000,
-          "cash": 9048000000,
-          "debt": 3624000000,
-          "shares": 1098034471,
-          "revenue": 4726000000,
-          "netIncome": -1234000000
-        },
         {
           "asOf": "2024-02-29",
           "form": "10-Q",
@@ -3911,7 +3897,7 @@
         },
         {
           "asOf": "2026-09-03",
-          "form": "10-K",
+          "form": "10-Q",
           "assets": 195888000000,
           "liabilities": 57510000000,
           "equity": 138378000000,
@@ -3922,6 +3908,20 @@
           "shares": 1129393151,
           "revenue": null,
           "netIncome": null
+        },
+        {
+          "asOf": "2026-12-03",
+          "form": "10-Q",
+          "assets": 265285000000,
+          "liabilities": 81088000000,
+          "equity": 184197000000,
+          "currentAssets": 131143000000,
+          "currentLiabilities": 31923000000,
+          "cash": 71404000000,
+          "debt": 3624000000,
+          "shares": 1131423212,
+          "revenue": 63613000000,
+          "netIncome": 47211000000
         }
       ]
     },
@@ -12785,7 +12785,7 @@
     },
     "CMCSA": {
       "cik": 1166691,
-      "entityName": "COMCAST CORPORATION",
+      "entityName": "COMCAST CORP",
       "quarters": [
         {
           "asOf": "2023-12-31",
