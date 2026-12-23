@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:57:53.957Z",
+  "generatedAt": "2026-12-23T01:42:09.375Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -4971,7 +4971,7 @@
     },
     "UBER": {
       "cik": 1543151,
-      "entityName": "UBER TECHNOLOGIES, INC.",
+      "entityName": "Uber Technologies, Inc",
       "quarters": [
         {
           "asOf": "2023-12-31",
