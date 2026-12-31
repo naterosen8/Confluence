@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:11:39.505Z",
+  "generatedAt": "2026-12-31T01:59:36.347Z",
   "companies": {
     "AAPL": {
       "cik": 320193,
@@ -9308,20 +9308,6 @@
       "entityName": "NIKE, Inc.",
       "quarters": [
         {
-          "asOf": "2023-11-30",
-          "form": "10-Q",
-          "assets": 37203000000,
-          "liabilities": 23057000000,
-          "equity": 14146000000,
-          "currentAssets": 24631000000,
-          "currentLiabilities": 8999000000,
-          "cash": 10502000000,
-          "debt": 8930000000,
-          "shares": 855351589,
-          "revenue": 13388000000,
-          "netIncome": 1578000000
-        },
-        {
           "asOf": "2024-02-29",
           "form": "10-Q",
           "assets": 37356000000,
@@ -9474,6 +9460,20 @@
           "shares": 855351589,
           "revenue": 11213000000,
           "netIncome": 712000000
+        },
+        {
+          "asOf": "2026-11-30",
+          "form": "10-Q",
+          "assets": 36878000000,
+          "liabilities": 21321000000,
+          "equity": 15557000000,
+          "currentAssets": 22914000000,
+          "currentLiabilities": 10348000000,
+          "cash": 8206000000,
+          "debt": 6863000000,
+          "shares": 855351589,
+          "revenue": 11023000000,
+          "netIncome": 543000000
         }
       ]
     },

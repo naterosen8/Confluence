@@ -83280,21 +83280,39 @@
     "symbol": "AAPL",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 341.54
+    "price": 341.54,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 339.98,
+      "returnPct": -0.4567546993031569,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "ABBV",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 288.17
+    "price": 288.17,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 291.95,
+      "returnPct": 1.3117257174584351,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "ABT",
     "verdict": "aligned-up",
     "score": 6,
-    "price": 105.98
+    "price": 105.98,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 111.43,
+      "returnPct": 5.142479713153428,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
@@ -83314,35 +83332,65 @@
     "symbol": "ADBE",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 205.89
+    "price": 205.89,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 201.79,
+      "returnPct": -1.9913546068288865,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "AMD",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 475.64
+    "price": 475.64,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 473.05,
+      "returnPct": -0.5445294760743367,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "AMGN",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 466.96
+    "price": 466.96,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 472.89,
+      "returnPct": 1.2699160527668336,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "AMZN",
     "verdict": "aligned-up",
     "score": 6,
-    "price": 272.83
+    "price": 272.83,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 271.84,
+      "returnPct": -0.36286332148224504,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "ANET",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 226.3
+    "price": 226.3,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 233.24,
+      "returnPct": 3.066725585505964,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
@@ -83362,21 +83410,39 @@
     "symbol": "AVGO",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 388.94
+    "price": 388.94,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 393.69,
+      "returnPct": 1.221268061911863,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "AXP",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 300.29
+    "price": 300.29,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 301.47,
+      "returnPct": 0.3929534783043081,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "BLK",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 1118.57
+    "price": 1118.57,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 1121.9399,
+      "returnPct": 0.30126858399565015,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
@@ -83396,63 +83462,117 @@
     "symbol": "C",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 110.43
+    "price": 110.43,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 110.635,
+      "returnPct": 0.18563796069908384,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "CAT",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 574.32
+    "price": 574.32,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 574.12,
+      "returnPct": -0.034823791614438895,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "CMCSA",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 26.93
+    "price": 26.93,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 27.37,
+      "returnPct": 1.6338655774229531,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "COIN",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 97.08
+    "price": 97.08,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 93.3,
+      "returnPct": -3.8936959208899893,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "COST",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 1047.7
+    "price": 1047.7,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 1053.83,
+      "returnPct": 0.5850911520473304,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "CRM",
     "verdict": "leaning-down",
     "score": -1,
-    "price": 154.69
+    "price": 154.69,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 152.95,
+      "returnPct": -1.124830305772842,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "CSCO",
     "verdict": "aligned-up",
     "score": 5,
-    "price": 130.62
+    "price": 130.62,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 137.38,
+      "returnPct": 5.1753177155106345,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "DE",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 630.77
+    "price": 630.77,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 627.64,
+      "returnPct": -0.4962189070501126,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "DIA",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 497.12
+    "price": 497.12,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 498.8,
+      "returnPct": 0.33794657225619706,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
@@ -83485,238 +83605,442 @@
     "symbol": "F",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 12.52
+    "price": 12.52,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 12.435,
+      "returnPct": -0.678913738019162,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "GE",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 347.91
+    "price": 347.91,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 351.43,
+      "returnPct": 1.0117559138857697,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "GILD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 161.51
+    "price": 161.51,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 164.59,
+      "returnPct": 1.9070026623738547,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "GM",
     "verdict": "aligned-up",
     "score": 6,
-    "price": 89.3
+    "price": 89.3,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 90.63,
+      "returnPct": 1.4893617021276577,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "GOOGL",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 289.92
+    "price": 289.92,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 282.05,
+      "returnPct": -2.714541942604858,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "GS",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 811.48
+    "price": 811.48,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 803.03,
+      "returnPct": -1.041307241090359,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "HD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 330.44
+    "price": 330.44,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 324.49,
+      "returnPct": -1.8006294637453057,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "HYG",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 76.12
+    "price": 76.12,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 76.08,
+      "returnPct": -0.05254860746191048,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "IBM",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 280.76
+    "price": 280.76,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 285.59,
+      "returnPct": 1.720330531414726,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "INTC",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 56.87
+    "price": 56.87,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 56.57,
+      "returnPct": -0.5275189027606774,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "JNJ",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 254.42
+    "price": 254.42,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 257.93,
+      "returnPct": 1.3796085213426694,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "JPM",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 307.5
+    "price": 307.5,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 308.22,
+      "returnPct": 0.2341463414634235,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "KO",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 93.28
+    "price": 93.28,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 94.11,
+      "returnPct": 0.889794168096053,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "LLY",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 1321.72
+    "price": 1321.72,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 1339.95,
+      "returnPct": 1.379263384075297,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "LMT",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 614.74
+    "price": 614.74,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 634.31,
+      "returnPct": 3.183459674008513,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "META",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 732.04
+    "price": 732.04,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 705.19,
+      "returnPct": -3.6678323588874804,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "MRK",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 136.19
+    "price": 136.19,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 137.2,
+      "returnPct": 0.7416109846537858,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "MS",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 167.29
+    "price": 167.29,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 164.37,
+      "returnPct": -1.74547193496323,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "MSFT",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 458.91
+    "price": 458.91,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 462.17,
+      "returnPct": 0.7103789414046306,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "NFLX",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 63.2
+    "price": 63.2,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 62.28,
+      "returnPct": -1.4556962025316482,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "NKE",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 32.62
+    "price": 32.62,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 32.46,
+      "returnPct": -0.4904966278356732,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "NOW",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 78.9
+    "price": 78.9,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 81.02,
+      "returnPct": 2.6869455006337013,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "ORCL",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 118.06
+    "price": 118.06,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 113.42,
+      "returnPct": -3.9302049805183805,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "OXY",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 52.37
+    "price": 52.37,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 52.84,
+      "returnPct": 0.8974603780790643,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PANW",
     "verdict": "aligned-up",
     "score": 3,
-    "price": 492.88
+    "price": 492.88,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 522.92,
+      "returnPct": 6.09478980684953,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PEP",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 139.21
+    "price": 139.21,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 138.78,
+      "returnPct": -0.3088858559011614,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PFE",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 26.27
+    "price": 26.27,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 26.55,
+      "returnPct": 1.0658545869813518,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PG",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 173.94
+    "price": 173.94,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 173.85,
+      "returnPct": -0.05174197999310304,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PLTR",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 205.75
+    "price": 205.75,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 212.92,
+      "returnPct": 3.484811664641549,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "PYPL",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 55.615
+    "price": 55.615,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 55.84,
+      "returnPct": 0.40456711318889044,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "RTX",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 206.84
+    "price": 206.84,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 209.3,
+      "returnPct": 1.1893250821891355,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "SBUX",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 104.72
+    "price": 104.72,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 107.37,
+      "returnPct": 2.5305576776165064,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "SCHW",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 94.75
+    "price": 94.75,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 93.47,
+      "returnPct": -1.3509234828496055,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "SLB",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 46.27
+    "price": 46.27,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 47.07,
+      "returnPct": 1.7289820618111025,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
@@ -83736,84 +84060,156 @@
     "symbol": "T",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 23.95
+    "price": 23.95,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 24.21,
+      "returnPct": 1.0855949895615933,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "TGT",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 160.64
+    "price": 160.64,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 158.38,
+      "returnPct": -1.4068725099601538,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "TLT",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 79.88
+    "price": 79.88,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 79.17,
+      "returnPct": -0.8888332498748045,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "TMO",
     "verdict": "aligned-up",
     "score": 6,
-    "price": 718.05
+    "price": 718.05,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 724.79,
+      "returnPct": 0.9386532971241571,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "TSLA",
     "verdict": "aligned-up",
     "score": 6,
-    "price": 392.16
+    "price": 392.16,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 387.54,
+      "returnPct": -1.178090575275399,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "TXN",
     "verdict": "aligned-up",
     "score": 4,
-    "price": 291.86
+    "price": 291.86,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 287.08,
+      "returnPct": -1.6377715342972758,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "UBER",
     "verdict": "aligned-down",
     "score": -4,
-    "price": 60.92
+    "price": 60.92,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 58.27,
+      "returnPct": -4.349967170059092,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "UPS",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 113.19
+    "price": 113.19,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 114.45,
+      "returnPct": 1.1131725417439748,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "V",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 438.72
+    "price": 438.72,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 443.11,
+      "returnPct": 1.0006382202771666,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "VZ",
     "verdict": "leaning-up",
     "score": 2,
-    "price": 50.41
+    "price": 50.41,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 51.205,
+      "returnPct": 1.5770680420551513,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "WFC",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 78.3
+    "price": 78.3,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 78.48,
+      "returnPct": 0.22988505747127308,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
     "symbol": "WMT",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 122.94
+    "price": 122.94,
+    "outcome": {
+      "resolvedDate": "2026-12-30",
+      "exitPrice": 123.3,
+      "returnPct": 0.29282576866764226,
+      "correct": false
+    }
   },
   {
     "date": "2026-12-22",
@@ -85488,10 +85884,59 @@
   },
   {
     "date": "2026-12-29",
+    "symbol": "ABBV",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 295.04
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "ABT",
+    "verdict": "aligned-up",
+    "score": 6,
+    "price": 106.98
+  },
+  {
+    "date": "2026-12-29",
     "symbol": "ADA/USD",
     "verdict": "leaning-down",
     "score": -2,
     "price": 0.1228
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "ADBE",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 205.01
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "AMD",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 476.95
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "AMGN",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 476.59
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "AMZN",
+    "verdict": "aligned-up",
+    "score": 6,
+    "price": 273.99
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "ANET",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 232.72
   },
   {
     "date": "2026-12-29",
@@ -85502,10 +85947,73 @@
   },
   {
     "date": "2026-12-29",
+    "symbol": "AVGO",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 397.98
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "AXP",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 305.86
+  },
+  {
+    "date": "2026-12-29",
     "symbol": "BTC/USD",
     "verdict": "leaning-down",
     "score": -2,
     "price": 48074.98
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "C",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 111.68
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "COIN",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 96.4
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "COP",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 139.56
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "CRM",
+    "verdict": "aligned-up",
+    "score": 3,
+    "price": 156.29
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "CSCO",
+    "verdict": "aligned-up",
+    "score": 5,
+    "price": 134.95
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "CVX",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 215.13
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "DIS",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 135.5
   },
   {
     "date": "2026-12-29",
@@ -85523,10 +86031,227 @@
   },
   {
     "date": "2026-12-29",
+    "symbol": "F",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 12.52
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "GE",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 354.47
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "GM",
+    "verdict": "aligned-up",
+    "score": 6,
+    "price": 90.62
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "GOOGL",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 285.55
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "GS",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 813.62
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "HD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 330.36
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "IBM",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 284.51
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "INTC",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 57.5
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "JPM",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 311.19
+  },
+  {
+    "date": "2026-12-29",
     "symbol": "LINK/USD",
     "verdict": "leaning-down",
     "score": -2,
     "price": 7.411
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "LLY",
+    "verdict": "aligned-down",
+    "score": -4,
+    "price": 1350.39
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "LMT",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 627.32
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "MA",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 683.18
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "META",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 722.07
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "MS",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 166.79
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "MSFT",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 461.84
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "MU",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 712.35
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "NFLX",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 63.03
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "NKE",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 33.42
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "NOW",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 80.25
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "NVDA",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 140.11
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "OXY",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 53.34
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "PANW",
+    "verdict": "leaning-up",
+    "score": 1,
+    "price": 507.71
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "PEP",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 141.85
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "PG",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 175.31
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "PLTR",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 208.53
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "QCOM",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 163.08
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "QQQ",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 674.72
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "RTX",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 208.96
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "SBUX",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 107.82
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "SCHW",
+    "verdict": "leaning-up",
+    "score": 2,
+    "price": 94.92
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "SLB",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 47.66
   },
   {
     "date": "2026-12-29",
@@ -85537,9 +86262,149 @@
   },
   {
     "date": "2026-12-29",
+    "symbol": "T",
+    "verdict": "leaning-up",
+    "score": 1,
+    "price": 24.41
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "TGT",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 161.96
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "TLT",
+    "verdict": "aligned-down",
+    "score": -4,
+    "price": 79.45
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "TMO",
+    "verdict": "aligned-up",
+    "score": 6,
+    "price": 729.65
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "TSLA",
+    "verdict": "aligned-up",
+    "score": 6,
+    "price": 384.24
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "TXN",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 292.01
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "UBER",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 58.86
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "UNH",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 353.85
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "UPS",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 115.86
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "V",
+    "verdict": "aligned-up",
+    "score": 4,
+    "price": 446.89
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "VZ",
+    "verdict": "leaning-up",
+    "score": 1,
+    "price": 51.45
+  },
+  {
+    "date": "2026-12-29",
+    "symbol": "WFC",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 79.33
+  },
+  {
+    "date": "2026-12-29",
     "symbol": "XRP/USD",
     "verdict": "leaning-down",
     "score": -2,
     "price": 0.7503
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "ADA/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.1266
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "AVAX/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 5.63
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "BTC/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 49999.98
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "DOGE/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.047
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "ETH/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 1596.18
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "LINK/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 7.636
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "SOL/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 60.4
+  },
+  {
+    "date": "2026-12-30",
+    "symbol": "XRP/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.7571
   }
 ]
