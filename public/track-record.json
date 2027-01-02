@@ -85782,7 +85782,13 @@
     "symbol": "ADA/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 0.1236
+    "price": 0.1236,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 0.1214,
+      "returnPct": -1.779935275080912,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -85824,7 +85830,13 @@
     "symbol": "AVAX/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 5.641
+    "price": 5.641,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 5.359,
+      "returnPct": -4.999113632334693,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -85845,7 +85857,13 @@
     "symbol": "BTC/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 49024.35
+    "price": 49024.35,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 47226.72,
+      "returnPct": -3.6668104727548605,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -85908,14 +85926,26 @@
     "symbol": "DOGE/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 0.0475
+    "price": 0.0475,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 0.0439,
+      "returnPct": -7.57894736842105,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
     "symbol": "ETH/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 1574.69
+    "price": 1574.69,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 1547.7,
+      "returnPct": -1.7139881500485816,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -85992,7 +86022,13 @@
     "symbol": "LINK/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 7.587
+    "price": 7.587,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 7.196,
+      "returnPct": -5.153552128641097,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -86153,7 +86189,13 @@
     "symbol": "SOL/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 60.12
+    "price": 60.12,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 58.07,
+      "returnPct": -3.40984697272122,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-28",
@@ -86258,7 +86300,13 @@
     "symbol": "XRP/USD",
     "verdict": "leaning-down",
     "score": -2,
-    "price": 0.7732
+    "price": 0.7732,
+    "outcome": {
+      "resolvedDate": "2027-01-02",
+      "exitPrice": 0.7234,
+      "returnPct": -6.440765649249864,
+      "correct": true
+    }
   },
   {
     "date": "2026-12-29",
@@ -87253,5 +87301,61 @@
     "verdict": "leaning-down",
     "score": -2,
     "price": 0.7398
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "ADA/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.1225
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "AVAX/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 5.415
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "BTC/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 47381.01
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "DOGE/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.044
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "ETH/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 1550.28
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "LINK/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 7.215
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "SOL/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 58.63
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "XRP/USD",
+    "verdict": "leaning-down",
+    "score": -2,
+    "price": 0.7298
   }
 ]
